@@ -1,0 +1,108 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f1f5f9;
+  color: #1e293b;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  max-width: 850px;
+  margin: 40px auto;
+  padding: 24px;
+}
+
+h1 {
+  margin-bottom: 8px;
+  color: #173b70;
+}
+
+.route {
+  margin: 8px 0;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.date {
+  margin-bottom: 30px;
+  color: #64748b;
+}
+
+.flight-card {
+  display: grid;
+  grid-template-columns: 1.2fr 0.7fr 1fr 0.7fr 1fr auto;
+  align-items: center;
+  gap: 16px;
+  margin: 12px 0;
+  padding: 18px;
+  background: white;
+  border: 1px solid #dbe3ee;
+  border-radius: 10px;
+}
+
+.flight-card h2 {
+  margin: 0 0 5px;
+  font-size: 17px;
+}
+
+.flight-card p,
+.time span,
+.duration span,
+.fare span {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.time,
+.duration,
+.fare {
+  display: grid;
+  gap: 5px;
+}
+
+.duration {
+  text-align: center;
+}
+
+.duration hr {
+  width: 100%;
+  border: 0;
+  border-top: 1px solid #94a3b8;
+}
+
+.fare strong {
+  color: #173b70;
+  font-size: 18px;
+}
+
+button {
+  padding: 9px 14px;
+  border: 0;
+  border-radius: 6px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+@media (max-width: 700px) {
+  .container {
+    margin: 16px auto;
+    padding: 16px;
+  }
+
+  .flight-card {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .duration {
+    order: 1;
+  }
+}
